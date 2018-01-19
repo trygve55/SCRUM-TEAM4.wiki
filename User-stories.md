@@ -1,7 +1,7 @@
 #### User story 1
 *"Som bruker 
-<br>ønsker jeg å opprette en bruker 
-<br>slik at jeg får tilgang til systemet"*
+<br>Ønsker jeg å opprette en bruker 
+<br>Slik at jeg får tilgang til systemet"*
 
 Krav:
  - Bruker er nødt til skrive inn fullt navn, email, passord, gjenta passord og brukernavn
@@ -11,8 +11,8 @@ Krav:
 ----------
 #### User story 2
 *"Som bruker 
-<br>ønsker jeg å registrere en handleliste 
-<br>slik at jeg har en oversikt over hva jeg skal handle på butikken"*
+<br>Ønsker jeg å registrere en handleliste 
+<br>Slik at jeg har en oversikt over hva jeg skal handle på butikken"*
 
 Krav:
 - Bruker må ha en gyldig brukerkonto og være logget inn i systemet.
@@ -22,7 +22,7 @@ Krav:
 -----
 #### User story 3
 *"Som bruker
-<br> ønsker jeg å registrere kostnader slik at jeg får n oversikt over <br>hvor pengene går"*
+<br>Ønsker jeg å registrere kostnader<br>Slik at jeg får en oversikt overhvor pengene går"*
 
 Krav: 
 - Bruker skal kunne legge en totalsum på kjøpte varer
@@ -30,9 +30,50 @@ Krav:
 ----
 #### User story 4
 *"Som bruker 
-<br>ønsker jeg å opprette ny gruppe 
-<br>slik at jeg kan holde rede på alt innenfor gruppen"*
+<br>Ønsker jeg å opprette ny gruppe 
+<br>Slik at jeg kan holde rede på alt innenfor gruppen"*
 
 Krav:
 - Bruker må skrive inn gruppenavn og valgt valuta for gruppen.
 - Hvis gruppenavnet allerede er tatt skal bruker varsles med feilmelding.
+----
+#### User story 5 
+*"Som bruker
+<br>Ønsker jeg å dele en handleliste <br>Slik at andre kan være med å redigere den"*
+
+Krav:
+- Bruker må velge å dele en handleliste
+- Bruker må starte å skrive inn brukernavn, fullt navn eller epost slik at forslag kommer opp.
+- Bruker må velge riktig bruker
+----
+#### User story 6
+*"Som bruker <br>Ønsker jeg å dele kostnader <br>Slik at vi får fordelt fellesutgiftene likt"*
+
+Krav:
+- Bruker må skrive inn beløp etter hver handletur på riktig handleliste
+- Bruker kan se alle handleturene til en valgt handleliste for å se fordelingen på fellesutgiftene
+- Bruker kan se hvem som skylder han/hun penger og hvem han/hun skylder. 
+----
+#### User story 7
+*"Som bruker <br>Ønsker jeg å kunne se hvor mye penger som blir brukt i en tidsperiode <br>Slik at jeg kan se hvor jeg kan spare penger"*
+
+Krav:
+- Bruker skal
+----
+#### User story 8
+*"Som bruker <br>Ønsker jeg å melde meg ut av en gruppe <br>Slik at jeg ikke er med hvis jeg ikke ønsker det"*
+
+Krav:
+- Bruker må trykke på en knapp for å melde seg ut av en valgt gruppe.
+- En avkrysningsmelding kommer opp for være sikker på at utmeldingen var korrekt.
+----
+#### User story 9
+*"Som bruker <br>Ønsker jeg å kunne endre glemt passord <br>Slik at jeg kan få tilgang til brukeren min igjen"*
+
+Krav:
+- Bruker må skrive inn epostadressen til brukeren sin
+- En epost blir sendt til epostadressen med muligheter for å endre passord
+- Det gamle passordet blir aldri vist
+----
+#### User story 10
+*"Som bruker <br>Ønsker jeg å håndtere gjøremål <br>Slik at "*
