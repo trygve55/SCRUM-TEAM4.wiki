@@ -1,1 +1,1 @@
-<div border="1">biox</div>
+<table border="1"><thead><tr><th>Box</th></tr></thead><tbody><tr><td>sss</td></tr></tbody></table>
