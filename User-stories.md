@@ -1,1 +1,3 @@
-NOTE: The note content.
+::: warning
+*here be dragons*
+:::
