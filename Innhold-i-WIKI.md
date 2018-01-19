@@ -5,15 +5,15 @@ Innholdet er:
 1.1 Userstories
 1.2 Domenemodell
 2. Brukertester og Konseptuelle modeller for GUI
-2.1 Brukertest
-2.2 Wireframe
-3. Systemdokumentasjon
-  3.1 Arkitektur
-  3.2 Prosjektstruktur
-  3.3 Klassediagram
-  3.4 Servertjenester
-  3.5 Databasemodell
-  3.6 Kildekode
-  3.7 Installasjon
-  3.8 CI og testing
-  3.9 Sikkerhet
+1. 2.1 Brukertest
+1. 2.2 Wireframe
+1. 3. Systemdokumentasjon
+1.   3.1 Arkitektur
+1.   3.2 Prosjektstruktur
+1.   3.3 Klassediagram
+1.   3.4 Servertjenester
+1.   3.5 Databasemodell
+1.   3.6 Kildekode
+1.   3.7 Installasjon
+1.   3.8 CI og testing
+1.   3.9 Sikkerhet
