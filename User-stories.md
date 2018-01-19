@@ -1,2 +1,3 @@
-ski
-<table border="1">hello bis</table>
+"Som bruker 
+ønsker jeg å opprette en bruker 
+slik at jeg får tilgang til systemet"
