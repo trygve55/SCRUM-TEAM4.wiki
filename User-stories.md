@@ -11,6 +11,8 @@ US1: Opprette bruker
 <br>US11: Varsel
 <br>US12: Oppdatere profil
 
+----
+
 #### User story 1 - Opprette bruker
 *"Som bruker 
 <br>Ønsker jeg å opprette en bruker 
