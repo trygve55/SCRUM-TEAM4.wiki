@@ -1,6 +1,5 @@
 Denne siden viser til dokumentasjon av prosjektet "Household manager".
 
-Innholdet er:
 ## Krav
 1. Userstories
 1. Domenemodell
