@@ -115,8 +115,10 @@ Krav:
 - Bruker må lagre de nye opplysningene slik at det blir oppdatert i profilen.
 ----
 #### User story 13 - ...
-*"Som bruker <br>Ønsker jeg å ... <br>Slik at jeg kan ..."*
+*"Som bruker <br>Ønsker jeg å dele informasjon <br>Slik at alle er oppdatert på ting som skjer"*
 
 Krav:
 - Bruker må ..
 ----
+#### User story 14 - ...
+*"Som bruker <br>Ønsker jeg å dele informasjon <br>Slik at alle er oppdatert på ting som skjer"*
