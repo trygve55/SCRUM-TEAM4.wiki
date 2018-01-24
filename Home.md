@@ -9,7 +9,7 @@ Denne siden viser til dokumentasjon av prosjektet "Household manager".
 ## Systemdokumentasjon
 1. Arkitektur
 1. Prosjektstruktur
-1. Klassediagram
+1. Moduloversikt
 1. Servertjenester
 1. Databasemodell
 1. Kildekode
