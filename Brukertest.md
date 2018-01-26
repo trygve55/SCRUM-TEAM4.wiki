@@ -20,21 +20,121 @@
 <br>- Ja <br>
 <br>Er det noe du syntes kunne vært annerledes? 
 <br>- Kunne vært en logo på siden
+
 <br><br>**_Registrer bruker siden:_**
 <br>Virker det greit å lage ny bruker?
 <br>- Ja, virker greit.
 <br><br>Er det noe du savner eller noe som kunne vært annerledes?
 <br>- Likte ikke at det er litt større mellomrom mellom "Gjenta passord" input og "fornavn" input. 
-<br><br>**_Index siden:_**
+
+br><br>**_Index/homepage siden:_**
 <br>Hva er inntrykket ditt av index-siden?
 <br>- Ser greit ut.
 <br><br>Er siden forståelig?
 <br>- Ja, siden er forståelig.
 <br><br>Noe som kunne vært annerledes?
 <br>- Nei, virker greit.
-<br><br>
 
-----
+<br><br>**_Profil side:_**
+<br>Er det greit å finne fram til informasjonen om brukeren din?
+<br>- Ja det er greit.
+<br><br>Er listene og slideren forståelige?
+<br>- Siden er forståelig.
+
+<br><br>**_Gjøremål siden:_**
+<br>Virker det greit å legge til ny liste?
+<br>-Ja
+<br><br> Er det noe du savner?
+<br>Nei, greit og oversiktlig
+
+<br><br>**_Handleliste siden:_**
+<br>Er det forståelig hvordan man legger til og sletter listeelementer?
+<br>- Ja
+<br><br>Er det forståelig hvordan man deler/legger til listeelementer i kosntader?
+<br>- "Share" virker litt uforståelig, virker som man skal dele med Facebook i stedet for med en gruppe. 
+
+<br><br>**_Gruppe feed:_**
+<br>Er det lett å velge mellom gruppene du er medlem i?
+<br>- Ja
+<br><br>Er det lett å se oppdateringer til gruppen?
+<br>-Ja, lett å se
+<br><br>Noe som kunne vært annerledes?
+<br>- Nei
+
+<br><br>**_Gruppe gjøremål:_**
+<br>Er det lett å se dine og gruppens gjøremål?
+<br>- Ja
+<br><br>Er det noe du savner?
+<br>- Nei
+
+<br><br>**_Gruppe handleliste:_**
+<br>Ser gruppe shoppinglisten rydding ut?
+<br>- Ja
+
+### Person 2
+**Om tester:** Mann 21år, går første-året Dataingeniør
+
+<br>**_Log in siden_**
+<br>Hvordan er førsteinntrykket ditt?
+<br>- Ser ut som en fin oversiktlig innlogging
+<br><br>Er det lett å forstå hvordan du logger inn, eventuelt lager bruker?
+<br>- Ja
+<br>**_Register siden_**
+<br>Virker det greit å lage ny bruker?
+<br>- Ser greit ut
+<br><br>Er det noe du savner eller noe som kunne vært annerledes? 
+<br>- Eventuelt kunne det vært stjerner på de tingene man er nødt til å fylle ut, og ingenting på de andre dersom man for eksempel ikke vil skrive inn mobilnr.
+
+<br>*__Hjemmesiden__*
+<br>Hva er inntrykket ditt av homepage-siden?
+<br>- Ser greit ut
+<br><br>Er den forståelig?
+<br>- Ja
+<br><br>Noe som kunne vært annerledes?
+<br>-Nei
+
+<br>**_Profile_**
+<br>Er det greit å finne fram til informasjonen om brukeren din?
+<br>- Ja
+<br><br>Noe som kunne vært annerledes eller noe du savner?
+<br>- Nei
+
+<br>**_Gjøremål side_**
+<br>Virker det greit å legge til ny liste?
+<br>- Ja. 
+•	Er det noe du savner?
+o	Ser greit ut men ser ikke helt poenget med å kunne markere ting som for eksempel må gjøres to ganger i uken, om man da må trykke inn igjen på listen. Kunne stått tider. (Wireframe skulle egentlig vært oppdatert med tider, da det allerede er implementert mulighet for å skive inn tidspunkt i programmet).
+Shoppinglists
+•	Er det forståelig hvordan man legger til og sletter listeelementer?
+o	Ja
+•	Er det forståelig hvordan man deler/legger til listeelementer i kostnader?
+o	Ja
+Group feed
+-	Er det lett å velge mellom gruppene du er medlem i?
+o	Ja
+-	Er det lett å se oppdateringer til gruppen
+o	Ja
+-	Noe som kunne vært bedre?
+o	Nei, ser ganske greit ut.
+
+Group tasks
+-	Er det lett å se dine og gruppens gjøremål?
+o	Ja, greit at man kan se sine egne gjøremål for seg selv i tillegg til alle gjøremålene til gruppen slik at du slipper å lete gjennom alle.
+-	Er det noe du savner?
+o	Nei
+Group shoppinglist
+-	Ser gruppe shoppinglisten rydding/oversiktlig ut?
+o	Ja
+-	Noe du ville endret?
+o	Legg til pris hva forskjellige ting koster (hver enkelt ting på listen).
+Group balance
+•	Er balansesiden forståelig?
+o	Ser bra ut
+•	Noe du ville endret?
+o	nei
+
+
+<br><br>
 
 ## Brukertest av litt uferdig applikasjon
 **Fysiske omgivelser:** labben <br>
@@ -60,9 +160,11 @@
 
 **_Handleliste:_**<br>
 <br>Hva syntes du om siden?
-<br>- Likte at listene kommer som tiles nedover. 
-<br><br>Hva ville du endret?
-<br>- Syntes at når man lager liste, så skal det gå ann å endre navn i det feltet hvor man legger til handleliste.
+<br>- Likte at listene kommer som tiles nedover. Syntes at når man lager liste, så skal det gå ann å endre navn i det feltet hvor man legger til handleliste. Ville hatt annen font (kjøp, oppgjør osv), ville det der skulle vært samme font som den inni selve handlelisten. Får 2005 følelse av fonten. Syntes fonten inni selve listen ser bra ut.
+
+**_Oppgjør handleliste:_**<br>
+<br> Hva syntes du?
+<br>- Bra
 
 **_Legg til ny gruppe side:_**<br>
 <br>Hva syntes du om siden?
@@ -73,10 +175,21 @@
 <br>- Likte ikke knappen, ser ikke ut som knapp hvor man skal legge ut noe, vil heller ha en ordentlig knapp man kan trykke på. Hadde vært lettere å forstå med en stor knapp. Ser ikke bra ut at navn står rett inntil streken. Syntes det er mye tomrom.
 
 **_Legge til gjøremål i en gruppe:_**<br>
-<br> 
+<br> Inntrykk
+<br>- Skulle kanskje hatt gjøremål i en boks, men ser greit ut. Er litt vanskelig å se at det er mulig å skrolle opp/ned. Vanskelig å se at det er flere gjøremål. 
 
-Lag innlegg
--	Likte ikke knappen, ser ikke ut som knapp hvor man skal legge ut noe, vil heller ha ordentlig knapp. Hadde vært mye lettere å forstå med stor knapp
-Gjøremål – legg til et par gjøremål
--	
+**_Sette deadline på gjøremål:_**<br>
+<br> Inntrykk
+<br>- Litt skeptisk til at det er mulig å sette deadline til en dato som allerede har vært, altså bakover i tid
+
+**_Utførte gjøremål:_**<br>
+<br>Funker men burde kanskje være en checkboks, vanskelig å vite at du må klikke for at de skal gå vekk. Ganske intuitivt med ikke helt den første gangen.
+
+**_Måltidsplanlegger_**<br>
+<br>Inntrykk
+<br>- Fint, likte at man kunne dra oppskriftene. Kult. Likte også at kalenderen bruker hele boksen, bruker hele plassen.
+
+**_Profil_**<br>
+<br>Inntrykk
+<br>- Liker ikke mellomnavn. Syntes man bare skal ha mellomnavn sammen med etternavn siden folk flest ikke har eller ikke bruker mellomnavn. Har ikke sett det på nettsider på lenge. Følger ikke at Settle slider burde være på profilsiden, eventuelt hatt en egen side for det.
 
