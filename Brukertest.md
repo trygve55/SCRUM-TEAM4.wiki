@@ -21,13 +21,13 @@
 <br>Er det noe du syntes kunne vært annerledes? 
 <br>- Kunne vært en logo på siden
 
-<br><br>**_Registrer bruker siden:_**
+<br>**_Registrer bruker siden:_**
 <br>Virker det greit å lage ny bruker?
 <br>- Ja, virker greit.
 <br><br>Er det noe du savner eller noe som kunne vært annerledes?
 <br>- Likte ikke at det er litt større mellomrom mellom "Gjenta passord" input og "fornavn" input. 
 
-br><br>**_Index/homepage siden:_**
+<br>**_Index/homepage siden:_**
 <br>Hva er inntrykket ditt av index-siden?
 <br>- Ser greit ut.
 <br><br>Er siden forståelig?
@@ -35,25 +35,25 @@ br><br>**_Index/homepage siden:_**
 <br><br>Noe som kunne vært annerledes?
 <br>- Nei, virker greit.
 
-<br><br>**_Profil side:_**
+<br>**_Profil side:_**
 <br>Er det greit å finne fram til informasjonen om brukeren din?
 <br>- Ja det er greit.
 <br><br>Er listene og slideren forståelige?
 <br>- Siden er forståelig.
 
-<br><br>**_Gjøremål siden:_**
+<br>**_Gjøremål siden:_**
 <br>Virker det greit å legge til ny liste?
 <br>-Ja
 <br><br> Er det noe du savner?
 <br>Nei, greit og oversiktlig
 
-<br><br>**_Handleliste siden:_**
+<br>**_Handleliste siden:_**
 <br>Er det forståelig hvordan man legger til og sletter listeelementer?
 <br>- Ja
 <br><br>Er det forståelig hvordan man deler/legger til listeelementer i kosntader?
 <br>- "Share" virker litt uforståelig, virker som man skal dele med Facebook i stedet for med en gruppe. 
 
-<br><br>**_Gruppe feed:_**
+<br>**_Gruppe feed:_**
 <br>Er det lett å velge mellom gruppene du er medlem i?
 <br>- Ja
 <br><br>Er det lett å se oppdateringer til gruppen?
@@ -61,13 +61,13 @@ br><br>**_Index/homepage siden:_**
 <br><br>Noe som kunne vært annerledes?
 <br>- Nei
 
-<br><br>**_Gruppe gjøremål:_**
+<br>**_Gruppe gjøremål:_**
 <br>Er det lett å se dine og gruppens gjøremål?
 <br>- Ja
 <br><br>Er det noe du savner?
 <br>- Nei
 
-<br><br>**_Gruppe handleliste:_**
+<br>**_Gruppe handleliste:_**
 <br>Ser gruppe shoppinglisten rydding ut?
 <br>- Ja
 
@@ -102,39 +102,40 @@ br><br>**_Index/homepage siden:_**
 <br>**_Gjøremål side_**
 <br>Virker det greit å legge til ny liste?
 <br>- Ja. 
-•	Er det noe du savner?
-o	Ser greit ut men ser ikke helt poenget med å kunne markere ting som for eksempel må gjøres to ganger i uken, om man da må trykke inn igjen på listen. Kunne stått tider. (Wireframe skulle egentlig vært oppdatert med tider, da det allerede er implementert mulighet for å skive inn tidspunkt i programmet).
-Shoppinglists
-•	Er det forståelig hvordan man legger til og sletter listeelementer?
-o	Ja
-•	Er det forståelig hvordan man deler/legger til listeelementer i kostnader?
-o	Ja
-Group feed
--	Er det lett å velge mellom gruppene du er medlem i?
-o	Ja
--	Er det lett å se oppdateringer til gruppen
-o	Ja
--	Noe som kunne vært bedre?
-o	Nei, ser ganske greit ut.
+<br><br>Er det noe du savner?
+<br>- Ser greit ut men ser ikke helt poenget med å kunne markere ting som for eksempel må gjøres to ganger i uken, om man da må trykke inn igjen på listen. Kunne stått tider. (Wireframe skulle egentlig vært oppdatert med tider, da det allerede er implementert mulighet for å skive inn tidspunkt i programmet).
 
-Group tasks
--	Er det lett å se dine og gruppens gjøremål?
-o	Ja, greit at man kan se sine egne gjøremål for seg selv i tillegg til alle gjøremålene til gruppen slik at du slipper å lete gjennom alle.
--	Er det noe du savner?
-o	Nei
-Group shoppinglist
--	Ser gruppe shoppinglisten rydding/oversiktlig ut?
-o	Ja
--	Noe du ville endret?
-o	Legg til pris hva forskjellige ting koster (hver enkelt ting på listen).
-Group balance
-•	Er balansesiden forståelig?
-o	Ser bra ut
-•	Noe du ville endret?
-o	nei
+<br>**_Shoppinglists_**
+<br>Er det forståelig hvordan man legger til og sletter listeelementer?
+<br>- Ja
+<br><br>Er det forståelig hvordan man deler/legger til listeelementer i kostnader?
+<br>- Ja
 
+<br>**_Group feed:_**
+<br>Er det lett å velge mellom gruppene du er medlem i?
+<br>- Ja
+<br><br>Er det lett å se oppdateringer til gruppen
+<br>- Ja
+<br><br>Noe som kunne vært bedre?
+<br>- Nei, ser ganske greit ut.
 
-<br><br>
+<br>**_Group tasks:_**
+<br>Er det lett å se dine og gruppens gjøremål?
+<br>- Ja, greit at man kan se sine egne gjøremål for seg selv i tillegg til alle gjøremålene til gruppen slik at du slipper å lete gjennom alle.
+<br><br>Er det noe du savner?
+<br>- Nei
+
+<br>**_Group shoppinglist:_**
+<br>Ser gruppe shoppinglisten rydding/oversiktlig ut?
+<br>- Ja
+<br><br>Noe du ville endret?
+<br>- Legg til pris hva forskjellige ting koster (hver enkelt ting på listen).
+
+<br>**_Group balance:_**
+<br>Er balansesiden forståelig?
+<br>- Ser bra ut
+<br><br>Noe du ville endret?
+<br>- Nei
 
 ## Brukertest av litt uferdig applikasjon
 **Fysiske omgivelser:** labben <br>
@@ -188,7 +189,6 @@ o	nei
 **_Måltidsplanlegger_**<br>
 <br>Inntrykk
 <br>- Fint, likte at man kunne dra oppskriftene. Kult. Likte også at kalenderen bruker hele boksen, bruker hele plassen.
-
 **_Profil_**<br>
 <br>Inntrykk
 <br>- Liker ikke mellomnavn. Syntes man bare skal ha mellomnavn sammen med etternavn siden folk flest ikke har eller ikke bruker mellomnavn. Har ikke sett det på nettsider på lenge. Følger ikke at Settle slider burde være på profilsiden, eventuelt hatt en egen side for det.
