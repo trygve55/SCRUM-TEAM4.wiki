@@ -79,7 +79,8 @@
 <br>- Ser ut som en fin oversiktlig innlogging
 <br><br>Er det lett å forstå hvordan du logger inn, eventuelt lager bruker?
 <br>- Ja
-<br>**_Register siden_**
+
+<br>**_Registrer ny bruker siden_**
 <br>Virker det greit å lage ny bruker?
 <br>- Ser greit ut
 <br><br>Er det noe du savner eller noe som kunne vært annerledes? 
@@ -143,53 +144,55 @@
 **Oppgaver som skulle løses:**
 
 - Registrere bruker
+-
 
-**_Login:_**<br> 
+<br>**_Login:_**
 <br>Hva er førsteinntrykket ditt av siden?
 <br>- Register ny bruker og glemt passord passet ikke helt inn, heller ikke facebook knappen eller generelt det nederste på siden. Vanskelig ut fra login siden å se hva det er siden handler om. Ingen måte å vite hva det er. Likte bakgrunnen, syntes den var nice.
 
-**_Registrer bruker:_**<br>
+<br>**_Registrer bruker:_**
 <br>Inntrykk?
 <br>- Ville fjernet mellomnavn, syntes det er uvant at man kan ha brukernavn. Ikke naturlig. Syntes ikke at "Vennligst fyll inn hvert felt markert med *" passet inn på siden. 
 <br><br>Observasjoner: spurte om han ville få mail når han opprettet bruker. Fant en bug hvor det ikke går an å bruke noen epost når registrerer bruker.
 
-**_Hjemmesiden:_**<br>
+<br>**_Hjemmesiden:_**
 <br>Inntrykk?
 <br>- Ser ut som hjemmeside, hvor folk legger ut ting. La merke til at alle poster blir lastet inn på en gang, syntes det kanskje kunne blitt ett problem dersom det fantes tusenvis av poster.
 <br><br>Noe du ville endret?
 <br>- Liker ikke mellomrom mellom containerne (hvor man ser bakgrunnen). Liker ikke at det er containere inni en container med samme farge. Hadde vært fint dersom bildet var rundt, og dersom det var mer mellomrom over bildet. 
 
-**_Handleliste:_**<br>
+<br>**_Handleliste:_**
 <br>Hva syntes du om siden?
 <br>- Likte at listene kommer som tiles nedover. Syntes at når man lager liste, så skal det gå ann å endre navn i det feltet hvor man legger til handleliste. Ville hatt annen font (kjøp, oppgjør osv), ville det der skulle vært samme font som den inni selve handlelisten. Får 2005 følelse av fonten. Syntes fonten inni selve listen ser bra ut.
 
-**_Oppgjør handleliste:_**<br>
+<br>**_Oppgjør handleliste:_**
 <br> Hva syntes du?
 <br>- Bra
 
-**_Legg til ny gruppe side:_**<br>
+<br>**_Legg til ny gruppe side:_**
 <br>Hva syntes du om siden?
 <br>- Likte designet her, syntes det var fint. Alt er veldig fint, men hadde vært fint med litt flere farger på felter eller lignende. 
 
-**_Lag innlegg i en gruppe:_**<br>
+<br>**_Lag innlegg i en gruppe:_**
 <br> Inntrykk?
 <br>- Likte ikke knappen, ser ikke ut som knapp hvor man skal legge ut noe, vil heller ha en ordentlig knapp man kan trykke på. Hadde vært lettere å forstå med en stor knapp. Ser ikke bra ut at navn står rett inntil streken. Syntes det er mye tomrom.
 
-**_Legge til gjøremål i en gruppe:_**<br>
+<br>**_Legge til gjøremål i en gruppe:_**
 <br> Inntrykk
 <br>- Skulle kanskje hatt gjøremål i en boks, men ser greit ut. Er litt vanskelig å se at det er mulig å skrolle opp/ned. Vanskelig å se at det er flere gjøremål. 
 
-**_Sette deadline på gjøremål:_**<br>
+<br>**_Sette deadline på gjøremål:_**
 <br> Inntrykk
 <br>- Litt skeptisk til at det er mulig å sette deadline til en dato som allerede har vært, altså bakover i tid
 
-**_Utførte gjøremål:_**<br>
+<br>**_Utførte gjøremål:_**
 <br>Funker men burde kanskje være en checkboks, vanskelig å vite at du må klikke for at de skal gå vekk. Ganske intuitivt med ikke helt den første gangen.
 
-**_Måltidsplanlegger_**<br>
+<br>**_Måltidsplanlegger_**
 <br>Inntrykk
 <br>- Fint, likte at man kunne dra oppskriftene. Kult. Likte også at kalenderen bruker hele boksen, bruker hele plassen.
-**_Profil_**<br>
+
+<br>**_Profil_**
 <br>Inntrykk
 <br>- Liker ikke mellomnavn. Syntes man bare skal ha mellomnavn sammen med etternavn siden folk flest ikke har eller ikke bruker mellomnavn. Har ikke sett det på nettsider på lenge. Følger ikke at Settle slider burde være på profilsiden, eventuelt hatt en egen side for det.
 
