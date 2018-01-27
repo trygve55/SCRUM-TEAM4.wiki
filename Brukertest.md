@@ -70,6 +70,7 @@
 <br>**_Gruppe handleliste:_**
 <br>Ser gruppe shoppinglisten rydding ut?
 <br>- Ja
+<br>
 
 ### Person 2
 **Om tester:** Mann 21år, går første-året Dataingeniør
@@ -138,13 +139,11 @@
 <br><br>Noe du ville endret?
 <br>- Nei
 
-## Brukertest av litt uferdig applikasjon
+## Brukertest av (uferdig) applikasjon
 **Fysiske omgivelser:** labben <br>
 **Teknologi:** datamaskin <br><br>
 **Oppgaver som skulle løses:**
-
-- Registrere bruker
--
+<br>Brukeren skal registrere en bruker.....
 
 <br>**_Login:_**
 <br>Hva er førsteinntrykket ditt av siden?
