@@ -1,1 +1,1 @@
-![Database modell](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/DatabaseModel.pdf)
+[Database modell](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/DatabaseModel.pdf)
