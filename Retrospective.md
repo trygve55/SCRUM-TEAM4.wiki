@@ -1,4 +1,4 @@
-### Retrospective board
+### Retrospektiv 1
 #### Bra:
 Kommunikasjon:
 - Åpen diskusjon
@@ -50,3 +50,47 @@ Arbeidsforhold:
 | 1    | Ukomfortabel | Jeg er litt ukomfortabel med å dele mine meninger og ideer med teamet | 0 |
 | 0    | Utrygg/redd  | Jeg er veldig ukomfortabel med å dele mine meninger og ideer med teamet, så i stedet smiler og nikker jeg og later som at alt er bra | 0 |
 
+
+
+
+### Retrospektiv 2
+#### Positivt:
+Arbeid:
+- Nesten ferdig med oppgaven.
+- “Snart ferdig!!”
+- Fint implementert nyhetsfeed og statistikkside.
+- Effektivt arbeid.
+
+Kommunikasjon:
+- Bedre kommunikasjon og gjennomgang enn til forrige sprint.
+- Bra kommunikasjon
+- Hyggelig teammedlemmer.
+- Kule tusjer.
+- Effektiv bruk av lapper
+- Godt teamarbeid / Good teamwork
+- Alle er presise.
+- Alle er arbeidsomme.
+- Godt samhold.
+- Flere ofrer fritid for prosjekt.
+
+#### Negativt:
+Kommunikasjon:
+-  Dårlig kommunikasjon frontend/backend: Alle enig
+
+Arbeid:
+- Mye overtid: Nja vi gjør det for å få til det ekstra
+- Mye error: Ajax har mye bugs – tidvis inkonsistent
+- Uoversiktlig med git og mange greiner.
+- Manglende dokumentasjon/kommentarer i backend. Vanskelig å forstå og videreutvikle.
+
+Arbeidsforhold:
+- Rotete arbeidsmiljø
+- Lite bordplass: Trangt, alle enig. Har minste bordet
+- Flinkere til å henge opp lapper til hva man jobber med, så det ikke blir dobbeltarbeid.
+- Trøtt: Alle enig.
+
+
+Skeivfordeling i tidsforbruk i teamet.
+Plager Andreas mye.
+Vanskelig å kommunisere til de som har headset.
+Mangler lapper, skulle laget flere.
