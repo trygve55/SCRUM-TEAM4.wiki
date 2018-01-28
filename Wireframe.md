@@ -1,27 +1,66 @@
-![login](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/27496066_10209622930405075_1321031984_n.png?oh=d87be8b85f52ad2cff616023dc70a9da&oe=5A704CEE)
-<br>På grunn av brukertestene så har vi endret login en del....
+**Wireframe**
+<br>![login](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Login.png)
+<br>**Nettside**
+<br>![login2](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-login-html-1517131303456.png)
+<br>**Om endringene**
+<br> Vi fikk noen kommentarer om logg inn siden, som er grunnen til at den har forandret seg en del. Logg inn pilen som vi hadde på logg inn siden var ikke så veldig tydelig, så vi har derfor nå en tydelig knapp det står logg inn på. Vi la også til logoen slik som noen ønsket fra Wireframe brukertesten.
+<br>
+**Wireframe**
+<br>![register](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Register.png)
+<br>**Nettside**
+<br>![register2](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-registerUser-html-1517131312839.png)
+<br>**Om endringene**
+<br>Hadde på Wireframe mellomrom mellom "Repeat password" og "Forename" inntastingsfeltene, noe vi da har fjernet på nettsiden. 
+<br>
+**Wireframe**
+<br>![forgot](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Forgot%20password.png)
+<br>**Nettside**
+<br>
+**Wireframe**
+<br>![profile](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Profile.png)
+<br>**Nettsiden**
+<br>![profile](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-ProfilePage-html-1517131419578.png)
+<br>**Endringer:**
+<br>Vi skulle egentlig ha en slider/carousel som på Wireframe som skulle vise hvor mye man skylder en bestemt person, og hvor mye en bestemt person skylder deg, men på brukertest var det noen som ikke forsto hvorfor man skulle ha det på profilsiden, så vi bestemte oss for å kommentere den ut. Vi slettet den ikke, slik at det eventuelt kunne blitt brukt under videre produksjon. På grunn av at vi fjernet den ga det oss en mulighet til å forbedre designet på profilsiden 
+<br>
+<br>![homepage](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Homepage.png)
+<br>
+<br>**Wireframe**
+<br>![groupfeed](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Groups%20feed.png)
+<br>**Nettsiden**
+<br>![groupfeed2](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-group-html-1517131732558.png)
+<br>
+<br>**Wireframe**
+<br>![grouptasks](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Groups%20tasks.png)
+<br>**Nettsiden**
+<br>![grouptasks2](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-group-html-1517131746358.png)
 
-![registeruser](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/27495795_10209622930445076_277346397_n.png?oh=59dc06d0da7e76cdfd8c662c4ff608ad&oe=5A704561)
+![groupshoplist](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Groups%20shop.png)
 
-![forgotpassword](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/27495935_10209622930365074_236016230_n.png?oh=e87ceaa61f81d7b4b22fca1676db00cc&oe=5A702AC9)
+![groupbalance](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Groups%20balance.png)
 
-![index](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/27495876_10209622930165069_307979311_n.png?oh=e500a963d218eed9e92971935b946d73&oe=5A704908)
+![groupstatistics](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Groups%20statistics.png)
 
-![Profilepage](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/27496580_10209622930205070_1288119585_n.png?oh=077966f49e965082127f526c0cfc1787&oe=5A6FE939)
+![shoppinglist](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Shoppinglists.png)
 
-![shoppinglist](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/27497743_10209622930485077_2127814810_n.png?oh=a89703582ec84bdd53ca6d0b9a08f608&oe=5A70256B)
+![shoppinglist2](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-shoppinglist-html-1517131703041.png)
 
-![tasks](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/27395026_10209622930285072_562231804_n.png?oh=3aca18362fede532e3c55f9917a70942&oe=5A701AA3)
+<br>**Wireframe**
+<br>![tasks](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Tasks.png)
 
-![groupfeed](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/27399895_10209622930085067_245626592_n.png?oh=9ae2732782f1b752c7380c9ce9b42982&oe=5A6F204B)
+<br>**Sider som ikke var på Wireframe men som vi la til etterhvert:**
+<br>![groupindex](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-group-html-1517131713874.png)
+<br>Tidligere på nettsiden og på Wireframe så var det slik som nå at man velger gruppe på siden, men tidligere ville man automatisk komme inn på en gruppe. Vi la derfor til en side med logoen når man trykker inn, slik at det blir mer tydelig at man velger gruppe til venstre. Vi syntes også det var passende å ha logoen ettersom det er gruppe newsfeed, handleliste og gjøremål som er den viktigste delen av nettsiden. 
+<br>
+<br>![reset](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-resetPassword-html-1517131346502.png)
 
-![grouptasks](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/27294562_10209622930045066_354229523_n.png?oh=fdc1eb228db28b63790c0beffecaee68&oe=5A6F1B14)
+<br>![mealplanner](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-group-html-1517131937243.png)
+<br>Måltidsplanlegger var en ide produkteier hadde underveis i produksjonen av nettsiden, som vi derfor implementerte. som er grunnen til at det ikke er noen Wireframe på den. 
 
-![shoppinglist](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/27395008_10209622930325073_712534478_n.png?oh=18ee8ad992b57bb45e25aca32edc206d&oe=5A6F2355)
 
-![Oppgjør](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/27497918_10209622930125068_515949691_n.png?oh=d80efff39c8ae445aeff943d01cb2633&oe=5A7059D4)
 <br> Vi har ikke denne siden i programmet vårt, vi har heller valgt å ha alt om oppgjør på shoppinglisten. Oppgjør blir derfor lett tilgjengelig. 
 
-![Statistikk](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/27394268_10209622930245071_702893413_n.png?oh=aefecffff9d8ba5ce19eef7ecf45a33b&oe=5A6FEFED)
 <br> Statistikk siden vår var ikke veldig detaljert på Wireframe, vi var ikke helt sikre på hvordan vi skulle gjøre det med det første, i tillegg til at statistikk skulle vi ikke begynne med før på sprint 2, og vi lagde Wireframe under sprint 1.
+
+
 
