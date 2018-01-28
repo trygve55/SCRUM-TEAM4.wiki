@@ -1,32 +1,26 @@
 Systemet benytter seg av tjenestene Travis-CI og Codecov som verktøy for kontinuerlig utvikling og testdekning av prosjektet.
 
-[![Build Status](https://travis-ci.org/trygve55/SCRUM-TEAM4.svg?branch=master)](https://travis-ci.org/trygve55/SCRUM-TEAM4) [![codecov](https://codecov.io/gh/trygve55/SCRUM-TEAM4/branch/master/graph/badge.svg)](https://codecov.io/gh/trygve55/SCRUM-TEAM4)
+
 
 ***
 
 ## Travis CI
 
+Prosjektet er satt opp slik at hver gang noe blir lagt til i master-greinen på GitHub blir det satt opp en test-database, deretter kjører testene med test-dataen fra [SQL/demo.sql](https://github.com/trygve55/SCRUM-TEAM4/blob/master/SQL/demo.sql) og hvis byggingen av prosjektet med testene er suksessful blir testdekningen til jobben som nettop ble kjørt sendt til Codecov.
+
 ```yaml
+#.travis.yml
 language: node_js
 sudo: false
 node_js:
   - "node"
-```
 
-
-```yaml
 notifications:
   email: false
-```
 
-Her tests
-
-```yaml
 branches:
   only:
   - master
-```
-
 
 script:
   - npm tst
@@ -37,11 +31,21 @@ after_success:
 services:
   - mysql
 
-
-```yaml
 before_install:
   - mysql -e 'CREATE DATABASE test;'
   - mysql -u root test < SQL/server.sql
   - npm install -g codecov
 ```
+
+
+
+
+
+
+
+## Codecov
+
+***
+
+[![Build Status](https://travis-ci.org/trygve55/SCRUM-TEAM4.svg?branch=master)](https://travis-ci.org/trygve55/SCRUM-TEAM4) [![codecov](https://codecov.io/gh/trygve55/SCRUM-TEAM4/branch/master/graph/badge.svg)](https://codecov.io/gh/trygve55/SCRUM-TEAM4)
 
