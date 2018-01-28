@@ -71,6 +71,7 @@ Metode | Prioritet | Årsak
 #### Kode som ikke testes
 
 Linjer av koden som har med facebook-api'et får vi ikke testet fordi "back-end" krever at man er en fullverdig facebook-bruker som vi ikke får til å kjøre i setupen til testene. Det er også noen veldig kompliserte POST og PUT metoder som ikke blir testet via enhetstesting, siden det ville kreve veldig kompliserte, ufleksible tester som egentlig strider med prinsippene for enhetstesting. Det ville også ta veldig lang tid for lite utbytte, noe som strider med SCRUM metodikken. I steden er disse testet manuelt ekstra grundig for å sikre riktig funksjonalitet. 
+Måten Codecov kjører er også litt feil, fordi den teller noen filer som ikke egentlig skal testes, som trekker ned total codecov. 
 
 
 ***
