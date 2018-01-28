@@ -46,7 +46,7 @@
 **Wireframe**
 <br>![groupshoplist](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Groups%20shop.png)
 <br>**Nettsiden**
-<br>https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-group-html-1517131811423.png
+<br>![groupshoplist2](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-group-html-1517131811423.png)
 <br>Også her gjorde vi siden med handleliste litt mer simpel. Vi har heller en knapp for oppgjør der man ser alt om oppgjør.
 <br><br>
 **Wireframe**
