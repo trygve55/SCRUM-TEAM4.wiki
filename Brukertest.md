@@ -146,13 +146,13 @@
 <br>**Endringer vi gjorde på grunn av brukertesten**
 <br>Testeren kommenterte at han ikke så poenget med å markere ting som skal gjøres flere ganger, og at det burde stått tid, noe vi allerede hadde begynt å implementere i applikasjonen, men som vi hadde glemt å ta med i Wireframe. Han ønsket også at det skulle være mulig å legge til pris på hva de forskjellige tingene koster, noe som nå er mulig i applikasjonen vår. 
 
-## Brukertest av (uferdig) applikasjon
+## Brukertest av (uferdig) nettside
 **Fysiske omgivelser:** labben <br>
 **Teknologi:** datamaskin <br><br>
 **Oppgaver som skulle løses:**
 <br>Brukeren skal registrere en bruker. Etter å ha registrert seg skal han navigere seg til handlelisten og opprette en handleliste og fylle den med noen artikler. Liknende gjennomføres på gjøremålsiden. Deretter skal han navigere til gruppe-siden og legge til en ny gruppe. Han skal så navigere seg til siden med innlegg til gruppesiden, og lage en post. Etter å ha laget innlegg skal han navigere til måltidsplanleggeren. Til slutt skal han navigere seg til profilsiden.
 
-<br>**Om tester**: Mann ..år, går førsteåret på Dataingeniør
+<br>**Om tester**: Mann, går førsteåret på Dataingeniør
 
 <br>**_Login:_**
 <br>Hva er førsteinntrykket ditt av siden?
@@ -206,3 +206,117 @@
 
 <br>**Endringer vi gjorde på grunn av brukertesten:**
 <br>Han likte ikke det nederste området på login siden, noe vi da endret på en god del. Han kommenterte også at det var veldig hvitt og mye mellomrom flere steder på siden, og vi har derfor prøvd å gi siden litt flere farger ved å legge til litt detaljer som blå kant øverst og nederst på newsfeed og gruppesidene, samt farger på knapper og liknende. Testeren kommenterte også at knappen man skal trykke på for å poste innlegg var alt for utydelig, og vi gjorde den derfor til en ordentlig knapp, for å gjøre den mer tydelig. Han sa flere ganger at han ikke likte at vi hadde med mellomnavn, og vi bestemte oss derfor å fjerne det. Gjøremålene syntes han at kunne vært i en boks eller lignende, da det var vanskelig å se om man kunne scrolle eller ikke, og den er nå i en blå boks, slik at vi fikk løst både det problemet samt problemet med en litt for hvit applikasjon. Testeren mente også at det hadde vært fint dersom bildene var runde, noe vi la til på alle steder hvor profilbilder vistes. 
+
+# Brukertest på uferdig nettside
+
+<br>**Fysiske omgivelser:** Hjemme til besteforeldre.
+<br>**Teknologi:** datamaskin
+<br>
+<br>**Oppgaver som skal løses**
+
+- Registrere ny bruker, komme inn på hovedsiden.
+- Navigere seg til profilsiden.
+- Navigere seg til siden med alle shoppinglister, så siden med alle gjøremåls lister.
+
+**Om tester:** Mann, 67år
+<br>**_Log in siden:_**
+<br>Hvordan er førsteinntrykket ditt?
+<br>- Oversiktlig
+<br><br>Er det lett å forstå hvordan du logger inn, eventuelt lager bruker?
+<br>- Ja
+<br>**_Register siden:_**
+<br>Er det lett å forstå hvordan du logger inn, eventuelt lager bruker?
+<br>- Vise navnet på feltet hele tiden eks. Fornavn:
+<br>**_Homepage:_**
+<br><br>Hva er inntrykket ditt av homepage-siden?
+<br>- Nøytralt, ordninert
+<br><br>Er den forståelig?
+<br>- Ja
+<br><br>Noe som kunne vært annerledes?
+<br>- Nei, virker greit.
+<br>**_Profile:_**
+<br><br>Lett å finne profilinstillinger:
+<br>- Ikke så lett å finne profilinstillinger
+<br><br>Er det greit å finne fram til informasjonen om brukeren din?
+<br>-Ja greit. Men blanding av engelsk og norsk.
+<br><br>Er listene og slideren forståelige?
+<br>- Ja
+<br>**_Tasks:_**
+<br>Virker det greit å legge til ny liste?
+<br>- Nei, virker ikke. Bruker gir opp
+<br>**_Shoppinglists:_**
+<br>Virker det greit å legge til ny liste?
+<br>- Nei, virker ikke. Bruker gir opp
+<br>Observasjoner: bruker ga opp å bruke systemet.
+
+# Brukertest på uferdig nettside
+<br>**_Fysiske omgivelser:_** Leilighet
+<br>**_Teknologi:_** Mac 
+<br><br>**_Oppgaver som skal løses:_**
+<br>Registrere ny bruker, komme inn på hovedsiden. Navigere seg til profilsiden. Navigere seg til siden med alle shoppinglister, så siden med alle gjøremåls lister og legge inn elementer. Bruker skal så navigere til Groups (group-feed), så navigere til gjøremål for bestemt gruppe og navigere til shoppinglist for bestemt bruker.
+
+<br>*__Om tester:__* Mann 51år
+
+<br>**_Log in siden:_**
+<br>Hvordan er førsteinntrykket ditt?
+<br>- Fine farger, lett å se hva man skal gjøre. Oversiktlig og enkelt design.
+<br><br>Er det lett å forstå hvordan du logger inn, eventuelt lager bruker?
+<br>- Delvis ja, slet litt med å skjønne logg inn ikonet man skulle trykke på for å logge inn. Ellers var alt enkelt å skjønne.
+<br><br>Kunne noe vært annerledes?
+<br>- At det står logg inn på logg inn knappen. Savnet også logo.
+
+<br>**_Register siden:_**
+<br>Virker det greit å lage ny bruker?
+<br>- Ikke noe problemer der. Likte også varslingen dersom noen av feltene ikke var fylt inn/fylt inn feil.
+<br><br>Er det noe du savner eller noe som kunne vært annerledes? 
+<br>- Nei.
+
+<br>**_Homepage:_**
+<br>Hva er inntrykket ditt av homepage-siden?
+<br>- Fint design, enkelt å finne fram til de andre sidene.
+<br><br>Er den forståelig?
+<br>- Siden er forståelig og enkel å navigere seg rundt på.
+<br>Noe som kunne vært annerledes?
+<br>- Nei, ikke som han kan se der og da. 
+
+<br>**_Profile:_**
+<br>Er det greit å finne fram til informasjonen om brukeren din?
+<br>- Ja.
+<br><br>Er listene og slideren forståelige?
+<br>- Listene er oversiktlige og fint design. Syntes det ble litt rotete med slideren.
+<br><br>Noe som kunne vært annerledes? Noe du savner?
+<br>- Kunne hatt en tabell eller annet med oppgjør, framfor slideren, eventuelt noe annet som er mer oversiktlig.
+
+<br>**_Tasks:_**
+<br>Virker det greit å legge til ny liste?
+<br>- Ja.
+<br><br>Er det noe du savner?
+<br>- Nei, fin side.
+
+<br>**_Shoppinglists:_**
+<br>Er det forståelig hvordan man legger til og sletter listeelementer?
+<br>- Ja, det var oversiktelig.
+<br><br>Er det forståelig hvordan man deler/legger til listeelementer i kostnader?
+<br>- Falt ikke naturlig å trykke på de knappene under listen, med deling og betale osv. Så ikke så forståelig hvordan dette skulle gjøres. 
+
+<br>**_Group feed:_**
+<br>Er det lett å velge mellom gruppene du er medlem i?
+<br>- Ja.
+<br><br>Er det lett å se oppdateringer til gruppen
+<br>- Ja, smart det er det første man kommer inn på, på en gruppe. 
+<br><br>Noe som kunne vært annerledes?
+<br>- Nei.
+
+<br>**_Group tasks:_**
+<br>Er det lett å se dine og gruppens gjøremål?
+<br>- Ja.
+<br><br>Er det noe du savner?
+<br>- Nei.
+
+<br>Group shoppinglist:<br>
+<br>Ser gruppe shoppinglisten rydding ut?
+<br>- Ja.
+<br><br>Noe du ville endret?
+<br>- Eventuelt litt bedre oversikt på hva de forskjellige knappene gjør. 
+
+Testeren kommenterte at logg inn ikonet var litt vanskelig å forstå. Nettsiden har nå en knapp hvor det står logg inn slik at det skal være tydelig og lett å se. Brukeren savnet også logo, noe vi opplevde på en annen brukertest, vi har derfor satt inn logo på logg inn siden. Han syntes slideren på profilsiden gjorde det veldig rotete, og vi valgte å skjule den fra nettsiden vår da vi også fikk kommentar på en annen brukertest om at den ikke passet inn. Vi valgte å ikke fjerne den med tanke på mulighet til senere videreutvikling.
