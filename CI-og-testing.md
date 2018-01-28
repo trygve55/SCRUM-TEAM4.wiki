@@ -37,12 +37,6 @@ before_install:
   - npm install -g codecov
 ```
 
-
-
-
-
-
-
 ### Codecov
 
 Brukes for å vise testdekningen til prosjektet. Modulen [npm codecov](https://www.npmjs.com/package/codecov) ble installert for å få denne funksjonen til å fungere. 
@@ -56,7 +50,12 @@ Brukes for å kjøre testene med testdekning med Codecov
 
 
 
+
+
+
 ***
+
+##### Lenker til prosjektes Travis-CI og Codecov
 
 [![Build Status](https://travis-ci.org/trygve55/SCRUM-TEAM4.svg?branch=master)](https://travis-ci.org/trygve55/SCRUM-TEAM4) [![codecov](https://codecov.io/gh/trygve55/SCRUM-TEAM4/branch/master/graph/badge.svg)](https://codecov.io/gh/trygve55/SCRUM-TEAM4)
 
