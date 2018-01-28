@@ -54,7 +54,7 @@ Brukes for å kjøre testene med testdekning med Codecov
 #### Viktige metoder som testes
 
 Metode | Route | Prioritet | Årsak
------------- | ------------- | ------------
+------------ | ------------- | ------------ | ------------
 /api/user/register | POST | Høy | Mister mye funksjonalitet uten
 /api/user/checkPassword | POST | Middels | Sikkerhet
 /api/user/password | POST | Høy | Endrer passord 
