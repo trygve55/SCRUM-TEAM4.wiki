@@ -1,1 +1,1 @@
-[Download database modell](files/https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/DomainDiagram%20(1).pdf "ALT TEXT")
+![Database modell](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/DatabaseModel.pdf)
