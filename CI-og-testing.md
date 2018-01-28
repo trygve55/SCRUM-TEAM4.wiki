@@ -2,7 +2,6 @@ Systemet benytter seg av tjenestene Travis-CI og Codecov som verktøy for kontin
 
 
 
-***
 
 ### Travis CI
 
