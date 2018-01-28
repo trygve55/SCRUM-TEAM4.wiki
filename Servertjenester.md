@@ -1,6 +1,6 @@
 
 ***
-# Api:
+# API:
 * language.js:  
 Allows languages to be easy to add and changed between.
 * auth.js:  
