@@ -53,18 +53,20 @@ Brukes for å kjøre testene med testdekning med Codecov
 
 #### Viktige metoder som testes
 
-Metode | Prioritet | Årsak
+Metode | Route | Prioritet | Årsak
 ------------ | ------------- | ------------
-/api/user/register | Høy | Mister mye funksjonalitet uten
-/api/user/checkPassword | Høy | Sikkerhet
+/api/user/register | POST | Høy | Mister mye funksjonalitet uten
+/api/user/checkPassword | POST | Middels | Sikkerhet
+/api/user/password | POST | Høy | Endrer passord 
 
 
 #### Mindre viktige metoder som testes
 
 Metode | Prioritet | Årsak
 ------------ | ------------- | ------------
-/api/user/register | Høy | Mister mye funksjonalitet uten
-/api/user/checkPassword | Høy | Sikkerhet
+/api/user/ | Høy | Uthenting a
+/api/user/checkPassword | Høy | Sikkerhetsårsaker
+/api/user/password | Høy | Sikkerhetsårsaker 
 
 #### Kode som ikke testes
 
