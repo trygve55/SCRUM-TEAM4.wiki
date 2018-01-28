@@ -15,7 +15,7 @@ Get things that need notifications, that appeared the last hour. (perhaps obsole
 * sanitize.js:  
 Make sure the input is not used for cross-site scripting and such.
 ***
-# API:
+## API:
 * language.js:  
 Allows languages to be easy to add and changed between.
 * auth.js:  
