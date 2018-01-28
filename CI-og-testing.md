@@ -34,6 +34,7 @@ services:
 before_install:
   - mysql -e 'CREATE DATABASE test;'
   - mysql -u root test < SQL/server.sql
+  - mysql -u root test < SQL/demo.sql
   - npm install -g codecov
 ```
 
