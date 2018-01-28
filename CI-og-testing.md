@@ -12,7 +12,7 @@ sudo: false
 node_js:
   - "node"
 ```
-Jajaj
+
 
 ```yaml
 notifications:
