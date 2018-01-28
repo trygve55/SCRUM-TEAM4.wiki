@@ -51,7 +51,7 @@ Codecov er et verktøy som brukes for å vise testdekningen til prosjektet. Modu
   - npm tst
 ```
 
-Denne funksjonen kjører testene med testdekning til Codecov
+Brukes for å kjøre testene med testdekning med Codecov
 
 
 
