@@ -1,3 +1,3 @@
 ## CI
 
-Systemet er satt opp til å bruke [I'm an inline-style link with title](https://www.google.com "Google's Homepage")
+Systemet er satt opp til å bruke [Travis-ci](https://travis-ci.org/ "Travis hjemmeside") 
