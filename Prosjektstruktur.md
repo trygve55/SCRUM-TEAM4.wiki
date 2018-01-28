@@ -1,4 +1,4 @@
-# External dependencies
+# Avhengigheter
 - bootstrap 4.0.0-beta3
 - jQuery 3.2.1
 - popper.js 1.12.9
