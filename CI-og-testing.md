@@ -11,13 +11,22 @@ language: node_js
 sudo: false
 node_js:
   - "node"
+```
+Jajaj
 
+```yaml
 notifications:
   email: false
+```
 
+Her tests
+
+```yaml
 branches:
   only:
   - master
+```
+
 
 script:
   - npm tst
@@ -28,6 +37,8 @@ after_success:
 services:
   - mysql
 
+
+```yaml
 before_install:
   - mysql -e 'CREATE DATABASE test;'
   - mysql -u root test < SQL/server.sql
