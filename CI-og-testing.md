@@ -48,9 +48,24 @@ script:
 
 Brukes for å kjøre testene med testdekning med Codecov
 
+#### Viktige metoder som testes
+
+Metode | Prioritet | Årsak
+------------ | ------------- | ------------
+/api/user/register | Høy | Mister mye funksjonalitet uten
+/api/user/checkPassword | Høy | Sikkerhet
 
 
+#### Mindre viktige metoder som testes
 
+Metode | Prioritet | Årsak
+------------ | ------------- | ------------
+/api/user/register | Høy | Mister mye funksjonalitet uten
+/api/user/checkPassword | Høy | Sikkerhet
+
+#### Kode som ikke testes
+
+Linjer av koden som har med facebook-api'et får vi ikke testet fordi "back-end" krever at man er en fullverdig facebook-bruker som vi ikke får til å kjøre i setupen til testene.
 
 
 ***
