@@ -14,7 +14,6 @@
 <br><br>
 
 # Mappestruktur
-
 <a href="url"><img src="https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/full.PNG" height="520"></a>
 <br>
 <a href="url"><img src="https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/full2.PNG" height="40"></a>
@@ -30,18 +29,17 @@
 
 <br><a href="url"><img src="https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/public.PNG" height="500"></a>
 <br>Mappen public inneholder undermapper html filene til sidene, samt undermapper som inneholder css, img, js, landing og templates.
-<br><br><br>
+<br><br>
 <br><a href="url"><img src="https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/css.PNG" height="400"></a>
 <a href="url"><img src="https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/js2.PNG" height="400"></a>
 <a href="url"><img src="https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/img.PNG" height="400"></a>
 <a href="url"><img src="https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/landing.PNG" height="400"></a>
 <br>Undermappene i css, js, img og landing mappene i public mappen. landing mappen inneholder css, sccs, js og bilder til landing siden (første siden til nettsiden).
-<br><br><br>
+<br><br>
 <a href="url"><img src="https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/temp1.PNG" height="500"></a>
 <a href="url"><img src="https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/temp2.PNG" height="500"></a>
 <br>Template mappen inneholder html templates til de ulike html sidene.
-
-<br><br><br>
+<br><br>
 <a href="url"><img src="https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/sql.PNG" height="300"></a>
 <a href="url"><img src="https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/test.PNG" height="300"></a>
 <br> sql og test mappene
