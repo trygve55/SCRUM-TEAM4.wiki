@@ -4,7 +4,7 @@ Systemet benytter seg av tjenestene Travis-CI og Codecov som verktøy for kontin
 
 ***
 
-## Travis CI
+### Travis CI
 
 Prosjektet er satt opp slik at hver gang noe blir lagt til i master-greinen på GitHub blir det satt opp en test-database, deretter kjører testene med test-dataen fra [SQL/demo.sql](https://github.com/trygve55/SCRUM-TEAM4/blob/master/SQL/demo.sql) og hvis byggingen av prosjektet med testene er suksessful blir testdekningen til jobben som nettop ble kjørt sendt til Codecov.
 
@@ -43,7 +43,7 @@ before_install:
 
 
 
-## Codecov
+### Codecov
 
 Codecov er et verktøy som brukes for å vise testdekningen til prosjektet. Modulen [npm codecov](https://www.npmjs.com/package/codecov) ble installert for å få denne funksjonen til å fungere. 
 
