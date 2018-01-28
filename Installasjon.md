@@ -23,3 +23,5 @@ The application require an internet connection in order to connect to the databa
 
 ## Endre port
 For å endre porten serveren kjører på gjøres dette i server.js på linje:1 bytt ut .listen(8000); på slutten av linjen med .listen([ønsket port]);
+## Endre email
+En egen email bør settes opp for å sende emailer, for å sette nytt passord etter at det gamle er glemt, og for å verifisere kontoen når en opprettes. For å bruke den nye emailen må en variabel "mailOptions" i user.js endres.
