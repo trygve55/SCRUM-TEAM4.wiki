@@ -48,6 +48,9 @@ script:
 
 Brukes for å kjøre testene med testdekning med Codecov
 
+## Testdekning
+
+
 #### Viktige metoder som testes
 
 Metode | Prioritet | Årsak
