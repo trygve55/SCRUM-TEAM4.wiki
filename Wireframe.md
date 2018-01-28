@@ -55,7 +55,10 @@
 
 **Wireframe**
 <br>![groupstatistics](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Groups%20statistics.png)
-<br>Statistikk siden vår var ikke veldig detaljert på Wireframe, vi var ikke helt sikre på hvordan vi skulle gjøre det med det første, i tillegg til at statistikk skulle vi ikke begynne med før på sprint 2, og vi lagde Wireframe under sprint 1.
+<br>**Nettside**
+<br>![stat1](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/stat1.PNG)
+<br>![stat2](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/stat2.PNG)
+<br>Statistikk siden vår var ikke veldig detaljert på Wireframe, vi var ikke helt sikre på hvordan vi skulle gjøre det med det første, i tillegg til at statistikk skulle vi ikke begynne med før på sprint 2, og vi lagde Wireframe under sprint 1. 
 
 <br><br>
 **Wireframe**
@@ -76,7 +79,7 @@
 <br>Vi hadde bare laget Wireframe for glemt passord siden som da er siden man kommer til dersom man trykker glemt passord på logg inn siden. Denne siden er den man får i link på epost etter at man har skrevet inn epost-adressen sin på glemt passord siden. 
 
 <br>![mealplanner](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-group-html-1517131937243.png)
-<br>Måltidsplanlegger var en ide produkteier hadde underveis i produksjonen av nettsiden, som vi derfor implementerte. som er grunnen til at det ikke er noen Wireframe på den. 
+<br>Måltidsplanlegger var noe vi begynte å tenke på ganske sent under utviklingen, og vi lagde derfor aldri noen Wireframe på den. 
 
 <br>**Generelt**<br>
 <br>Vi har i ganske stor grad fulgt Wireframe. Stilen er definitivt beholdt, det er mer bare småting når det kommer til design vi har endret, og noe funksjon vi har endret eller lagt til. 
