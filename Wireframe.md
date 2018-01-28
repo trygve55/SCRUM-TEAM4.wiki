@@ -66,7 +66,7 @@
 
 <br>**Wireframe**
 <br>![tasks](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Tasks.png)
-<br>Vi begynte på en side hvor man skal ha personlige gjøremål, men ettersom dette ikke var noe oppgaven krevde av oss valgte vi å nedprioritere denne siden. Den ble ikke helt ferdig front-end, så vi valgte å skjule den fra nettsiden. Vi har ikke slettet siden og back-end for den er implementert. Derfor hadde det vært lett å videreutvikle siden. 
+<br>Side for personlige gjøremål.
 
 <br>**Sider som ikke var på Wireframe men som vi la til etterhvert:**
 <br>![groupindex](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-group-html-1517131713874.png)
