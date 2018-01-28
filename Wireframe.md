@@ -15,7 +15,7 @@
 **Wireframe**
 <br>![forgot](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Forgot%20password.png)
 <br>**Nettside**
-<br>Ikke så mange endringer ble gjort på glemt passord siden.
+<br>Nettsiden ser eksakt lik ut, eneste som ble lagt til var en link til logg inn siden. 
 <br><br>
 **Wireframe**
 <br>![profile](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Profile.png)
@@ -27,14 +27,14 @@
 **Wireframe**
 <br>![homepage](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Homepage.png)
 <br>**Nettsiden**
-<br>
-<br>
+<br>![homepage2](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-index-html-1517142381085.png)
+<br>Vi valgte å fjerne dagens gjøremål ettersom man uansett vil få varsler om gjøremål man ikke har gjort en dag. 
 <br><br>
 **Wireframe**
 <br>![groupfeed](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Groups%20feed.png)
 <br>**Nettsiden**
 <br>![groupfeed2](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/screencapture-localhost-8000-group-html-1517131732558.png)
-<br>
+<br>Ikke så store endringer. På nettsiden kan man legge til post. Vi hadde rammer rundt innleggene tidligere på nettsiden slik som i Wireframe, men under brukertest var det noen som syntes at det ikke så helt bra ut. De syntes det var for hvitt. Vi la derfor til litt farger på knappene og på kanter øverst og nederst på siden. 
 <br><br>
 **Wireframe**
 <br>![grouptasks](https://github.com/trygve55/SCRUM-TEAM4/blob/master/wiki/Groups%20tasks.png)
