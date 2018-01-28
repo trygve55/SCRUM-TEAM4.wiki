@@ -1,42 +1,42 @@
 * api.js:  
-This sets which parts of the API will be available.
+Bestemmer hvilke deler av APIet som vil være tilgjengelig.
 * auth.js:  
-Password hashing.
+Passord hashing.
 * convert.js:  
-Convert the currencies where needed if currency is updated somewhere.
+Konverterer valuta hvor det trengs dersom valuta endres noen steder.
 * img_compress.js:  
-Compress images so they don't take up more space than neccesary.
+Komprimerer bilder slik at de ikke tar opp mer plass enn nødvendig.
 * main.js:  
-Import modules and get the server ready to go.
+Importerer moduler og gjør serveren klar.
 * mysql.js:  
-Database connection and typecasting booleans for the database.
-* notify.js:  
-Get things that need notifications, that appeared the last hour. (perhaps obsolete)
+Database forbindelse og typecastin booleans for databasen.
+* notify.js:
+Henter invitasjoner til handlelister og grupper, samt varsler om gjøremål som har gått ut eller som veldig snart går ut.
 * sanitize.js:  
-Make sure the input is not used for cross-site scripting and such.
+Sørger for at input ikke blir brukt for cross-site scripting og liknende.
 ***
 ## API:
 * language.js:  
-Allows languages to be easy to add and changed between.
+Sørger for lett implementasjon og endring av språk.
 * auth.js:  
-Controls login and logout services, as well as facebook login.
-* user.js:  
-User control. Create, remove and edit users. Also makes sure that the usernames and emails are correct.
+Kontrollerer logg inn og logg ut tjenester, samt innlogging med facebook.
+* user.js:
+Bruker tjenester. Legge til, fjerne og redigere brukere. Sørger også for at brukernavn og epost stemmer.
 * group.js:  
-The general group related functions. More specific for the various tabs is contained in shopping list, news, and tasks among others.
+Generell gruppe relatert til funksjoner. Mer spesifikt for de ulike fanene for grupper som handleliste, innlegg, gjøremål, handleliste og statistikk. 
 * shoppingList.js:  
-Everything you need to work with the shopping lists in the system. Closely connected to budget. Also contains some of the functionality for statistics in the statistics tab.
+Alt man trenger for å bruke handlelistene i systemet. Nært forbundet med budget. Inneholder også noe av funksjonaliteten for statistikk som man finner i statistikk fanen på gruppesiden.
 * currency.js:  
-The system allows specifying currency, so that it can be used when working with other currencies. The functionality is compactly contained here.
+Systemet tillater bruker å velge valuta, slik at den kan fungere sammen med andre valutaer. 
 * tasks.js:  
-The system uses tasks to remind the users of what to do when. This is contained here, including the notifications.
+Systemet bruker gjøremål til å påminne brukere om hva de må gjøre når. Dette samt notifikasjoner ligger her.
 * tasksPrivate.js:  
-The same as tasks, but contained to only a single user. These tasks can't be shared and will only notify the user who created them.
-* budget.js:  
-The economy behind all that is bought and/or sold. Contains most of the data that is used for statistics.
+Samme som tasks.js bare at det gjelder for én bruker. Disse gjøremålene kan ikke deles med andre, og kun brukeren som har laget gjøremålene vil få varsel om de.
+* budget.js:
+Regnskap for alt som er kjøpt og/eller solgt. Inneholder mesteparten av data brukt for statistikk siden.
 * news.js:  
-This is for the posts that are made in groups. Posts are sorted by the time they are posted.
+Dette er for innlegg som er laget i grupper. Innlegg sorteres etter når de er postet. Nyeste poster havner øverst.
 * notify.js:  
-This finds and tells what needs to be notified about.
+Finner ut og forteller hva bruker trenger å få varsel om.
 * recipe.js:  
-This is all about the recipes and the food planning.
+Inneholder alt for oppskrifter og måltidsplanlegging.
