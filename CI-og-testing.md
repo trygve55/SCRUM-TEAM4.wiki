@@ -45,6 +45,16 @@ before_install:
 
 ## Codecov
 
+Codecov er et verktøy som brukes for å vise testdekningen til prosjektet. Modulen [npm codecov](https://www.npmjs.com/package/codecov) ble installert for å få denne funksjonen til å fungere. 
+
+```yaml
+  - npm tst
+```
+
+Denne funksjonen kjører testene med testdekning til Codecov
+
+
+
 ***
 
 [![Build Status](https://travis-ci.org/trygve55/SCRUM-TEAM4.svg?branch=master)](https://travis-ci.org/trygve55/SCRUM-TEAM4) [![codecov](https://codecov.io/gh/trygve55/SCRUM-TEAM4/branch/master/graph/badge.svg)](https://codecov.io/gh/trygve55/SCRUM-TEAM4)
