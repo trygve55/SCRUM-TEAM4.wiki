@@ -22,4 +22,4 @@ $ npm start
 The application require an internet connection in order to connect to the database, and will be available at [here](http://localhost:8000) på serverens egen domene med porten 8000
 
 ## Endre port
-For å endre porten serveren kjører på gjøres dette i server.js
+For å endre porten serveren kjører på gjøres dette i server.js på linje:1 bytt ut .listen(8000); på slutten av linjen med .listen([ønsket port]);
