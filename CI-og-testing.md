@@ -59,18 +59,12 @@ Metode | Route | Prioritet | Årsak
 /api/user/checkPassword | POST | Middels | Sikkerhet
 /api/user/password | POST | Høy | Endrer passord 
 
-
-#### Mindre viktige metoder som testes
-
-Metode | Prioritet | Årsak
------------- | ------------- | ------------
-/api/user/getUser | Høy | Uthenting av bruker info
-/api/user/checkPassword | Høy | Sikkerhetsårsaker
-/api/user/password | Høy | Sikkerhetsårsaker 
-
 #### Kode som ikke testes
 
 Linjer av koden som har med facebook-api'et får vi ikke testet fordi "back-end" krever at man er en fullverdig facebook-bruker som vi ikke får til å kjøre i setupen til testene. Det er også noen veldig kompliserte POST og PUT metoder som ikke blir testet via enhetstesting, siden det ville kreve veldig kompliserte, ufleksible tester som egentlig strider med prinsippene for enhetstesting. Det ville også ta veldig lang tid for lite utbytte, noe som strider med SCRUM metodikken. I steden er disse testet manuelt ekstra grundig for å sikre riktig funksjonalitet. For å teste login med Facebook så trenger vi en user access token fra facebook men denne er bare gyldig i to timer og krever en en facebook bruker som logger inn med brukernavn og passord hver gang for å hente en ny user access token.
+
+REST kall som behandler bilder komprimerer og resizer bilder før de lagres, dermed er det vanskelig å sjekke om det vi får tilbake er akkurat det vi forventer.
+
 Måten Codecov kjører er også litt feil, fordi den teller noen filer som ikke egentlig skal testes, som trekker ned total codecov. 
 
 
