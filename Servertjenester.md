@@ -2,7 +2,7 @@
 ***
 # Api:
 * language.js:
-Allows languages to be easy to add and change between.
+Allows languages to be easy to add and changed between.
 * auth.js:
 Controls login and logout services, as well as facebook login.
 * user.js:
