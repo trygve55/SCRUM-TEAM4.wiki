@@ -211,40 +211,39 @@
 
 <br>**Fysiske omgivelser:** Hjemme til besteforeldre.
 <br>**Teknologi:** datamaskin
-<br>
-<br>**Oppgaver som skal løses**
+<br><br>**Oppgaver som skal løses**
 
 - Registrere ny bruker, komme inn på hovedsiden.
 - Navigere seg til profilsiden.
 - Navigere seg til siden med alle shoppinglister, så siden med alle gjøremåls lister.
 
 **Om tester:** Mann, 67år
-<br>**_Log in siden:_**
+<br><br>**_Log in siden:_**
 <br>Hvordan er førsteinntrykket ditt?
 <br>- Oversiktlig
 <br><br>Er det lett å forstå hvordan du logger inn, eventuelt lager bruker?
 <br>- Ja
-<br>**_Register siden:_**
+<br><br>**_Register siden:_**
 <br>Er det lett å forstå hvordan du logger inn, eventuelt lager bruker?
 <br>- Vise navnet på feltet hele tiden eks. Fornavn:
-<br>**_Homepage:_**
-<br><br>Hva er inntrykket ditt av homepage-siden?
+<br><br>**_Homepage:_**
+<br>Hva er inntrykket ditt av homepage-siden?
 <br>- Nøytralt, ordninert
 <br><br>Er den forståelig?
 <br>- Ja
 <br><br>Noe som kunne vært annerledes?
 <br>- Nei, virker greit.
-<br>**_Profile:_**
-<br><br>Lett å finne profilinstillinger:
+<br><br>**_Profile:_**
+<br>Lett å finne profilinstillinger:
 <br>- Ikke så lett å finne profilinstillinger
 <br><br>Er det greit å finne fram til informasjonen om brukeren din?
 <br>-Ja greit. Men blanding av engelsk og norsk.
 <br><br>Er listene og slideren forståelige?
 <br>- Ja
-<br>**_Tasks:_**
+<br><br>**_Tasks:_**
 <br>Virker det greit å legge til ny liste?
 <br>- Nei, virker ikke. Bruker gir opp
-<br>**_Shoppinglists:_**
+<br><br>**_Shoppinglists:_**
 <br>Virker det greit å legge til ny liste?
 <br>- Nei, virker ikke. Bruker gir opp
 <br>Observasjoner: bruker ga opp å bruke systemet.
