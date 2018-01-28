@@ -48,6 +48,7 @@ before_install:
 Codecov er et verktøy som brukes for å vise testdekningen til prosjektet. Modulen [npm codecov](https://www.npmjs.com/package/codecov) ble installert for å få denne funksjonen til å fungere. 
 
 ```yaml
+script:
   - npm tst
 ```
 
