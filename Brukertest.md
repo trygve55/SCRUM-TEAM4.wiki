@@ -72,6 +72,10 @@
 <br>- Ja
 <br>
 
+<br>**_Endringer vi gjorde etter denne brukertesten_**
+- Fikk blant annet kommentar om at det burde vært en logo på siden der man logger inn, som vi da i etterkant har lagt til. Andre endringer vi gjorde var at vi fjernet det mellomrommet på registrer bruker siden som hadde vært på Wireframe versjonen. Vi byttet også ut "share", og skrev heller "members/medlemmer", da det er dem man ønsker å dele noe med, ikke Facebook som testeren hadde fått inntrykk av. 
+<br>
+
 ### Person 2
 **Om tester:** Mann 21år, går første-året Dataingeniør
 
@@ -93,7 +97,7 @@
 <br><br>Er den forståelig?
 <br>- Ja
 <br><br>Noe som kunne vært annerledes?
-<br>-Nei
+<br>- Nei
 
 <br>**_Profile_**
 <br>Er det greit å finne fram til informasjonen om brukeren din?
@@ -105,7 +109,7 @@
 <br>Virker det greit å legge til ny liste?
 <br>- Ja. 
 <br><br>Er det noe du savner?
-<br>- Ser greit ut men ser ikke helt poenget med å kunne markere ting som for eksempel må gjøres to ganger i uken, om man da må trykke inn igjen på listen. Kunne stått tider. (Wireframe skulle egentlig vært oppdatert med tider, da det allerede er implementert mulighet for å skive inn tidspunkt i programmet).
+<br>- Ser greit ut men ser ikke helt poenget med å kunne markere ting som for eksempel må gjøres to ganger i uken, om man da må trykke inn igjen på listen. Kunne stått tider. 
 
 <br>**_Shoppinglists_**
 <br>Er det forståelig hvordan man legger til og sletter listeelementer?
@@ -139,6 +143,9 @@
 <br><br>Noe du ville endret?
 <br>- Nei
 
+<br>**Endringer vi gjorde på grunn av brukertesten**
+<br>Testeren kommenterte at han ikke så poenget med å markere ting som skal gjøres flere ganger, og at det burde stått tid, noe vi allerede hadde begynt å implementere i applikasjonen, men som vi hadde glemt å ta med i Wireframe. Han ønsket også at det skulle være mulig å legge til pris på hva de forskjellige tingene koster, noe som nå er mulig i applikasjonen vår. 
+
 ## Brukertest av (uferdig) applikasjon
 **Fysiske omgivelser:** labben <br>
 **Teknologi:** datamaskin <br><br>
@@ -150,7 +157,6 @@
 <br>**_Login:_**
 <br>Hva er førsteinntrykket ditt av siden?
 <br>- Register ny bruker og glemt passord passet ikke helt inn, heller ikke facebook-knappen eller generelt det nederste på siden. Vanskelig ut fra login siden å se hva det er siden handler om. Ingen måte å vite hva det er. Likte bakgrunnen, syntes den var nice.
-<br>Observasjoner: fant en bug, gikk ikke an å registrere med noen eposter. 
 
 <br>**_Registrer bruker:_**
 <br>Inntrykk?
@@ -185,7 +191,7 @@
 
 <br>**_Sette deadline på gjøremål:_**
 <br> Inntrykk
-<br>- Litt skeptisk til at det er mulig å sette deadline til en dato som allerede har vært, altså bakover i tid
+<br>- Litt skeptisk til at det er mulig å sette deadline til en dato som allerede har vært, altså bakover i tid.
 
 <br>**_Utførte gjøremål:_**
 <br>Funker men burde kanskje være en checkboks, vanskelig å vite at du må klikke for at de skal gå vekk. Ganske intuitivt med ikke helt den første gangen.
@@ -198,3 +204,5 @@
 <br>Inntrykk
 <br>- Liker ikke mellomnavn. Syntes man bare skal ha mellomnavn sammen med etternavn siden folk flest ikke har eller ikke bruker mellomnavn. Har ikke sett det på nettsider på lenge. Følger ikke at Settle slider burde være på profilsiden, eventuelt hatt en egen side for det.
 
+<br>**Endringer vi gjorde på grunn av brukertesten:**
+<br>Han likte ikke det nederste området på login siden, noe vi da endret på en god del. Han kommenterte også at det var veldig hvitt og mye mellomrom flere steder på siden, og vi har derfor prøvd å gi siden litt flere farger ved å legge til litt detaljer som blå kant øverst og nederst på newsfeed og gruppesidene, samt farger på knapper og liknende. Testeren kommenterte også at knappen man skal trykke på for å poste innlegg var alt for utydelig, og vi gjorde den derfor til en ordentlig knapp, for å gjøre den mer tydelig. Han sa flere ganger at han ikke likte at vi hadde med mellomnavn, og vi bestemte oss derfor å fjerne det. Gjøremålene syntes han at kunne vært i en boks eller lignende, da det var vanskelig å se om man kunne scrolle eller ikke, og den er nå i en blå boks, slik at vi fikk løst både det problemet samt problemet med en litt for hvit applikasjon. Testeren mente også at det hadde vært fint dersom bildene var runde, noe vi la til på alle steder hvor profilbilder vistes. 
