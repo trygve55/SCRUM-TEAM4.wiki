@@ -143,11 +143,12 @@
 **Fysiske omgivelser:** labben <br>
 **Teknologi:** datamaskin <br><br>
 **Oppgaver som skulle løses:**
-<br>Brukeren skal registrere en bruker.....
+<br>Brukeren skal registrere en bruker. Etter å ha registrert seg skal han navigere seg til handlelisten og opprette en handleliste og fylle den med noen artikler. Liknende gjennomføres på gjøremålsiden. Deretter skal han navigere til gruppe-siden og legge til en ny gruppe. Han skal så navigere seg til siden med innlegg til gruppesiden, og lage en post. Etter å ha laget innlegg skal han navigere til måltidsplanleggeren. Til slutt skal han navigere seg til profilsiden.
 
 <br>**_Login:_**
 <br>Hva er førsteinntrykket ditt av siden?
-<br>- Register ny bruker og glemt passord passet ikke helt inn, heller ikke facebook knappen eller generelt det nederste på siden. Vanskelig ut fra login siden å se hva det er siden handler om. Ingen måte å vite hva det er. Likte bakgrunnen, syntes den var nice.
+<br>- Register ny bruker og glemt passord passet ikke helt inn, heller ikke facebook-knappen eller generelt det nederste på siden. Vanskelig ut fra login siden å se hva det er siden handler om. Ingen måte å vite hva det er. Likte bakgrunnen, syntes den var nice.
+<br>Observasjoner: fant en bug, gikk ikke an å registrere med noen eposter. 
 
 <br>**_Registrer bruker:_**
 <br>Inntrykk?
